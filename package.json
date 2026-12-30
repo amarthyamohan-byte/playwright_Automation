@@ -1,0 +1,23 @@
+{
+  "name": "playwright_automation",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/amarthyamohan-byte/playwright_Automation#readme",
+  "bugs": {
+    "url": "https://github.com/amarthyamohan-byte/playwright_Automation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amarthyamohan-byte/playwright_Automation.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
